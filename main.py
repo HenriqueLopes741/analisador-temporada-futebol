@@ -15,21 +15,20 @@ def mostrar_resumo(jogos):
     total, casa, fora, aproveitamento = calcular_stats(jogos)
 
     print("\n===== RESUMO DA TEMPORADA =====")
-    print("\nGERAL")
+    print("\n📊 GERAL")
     print(f"Vitórias: {total['V']}")
     print(f"Empates: {total['E']}")
     print(f"Derrotas: {total['D']}")
-    print(f"Gols pró: {total['gp']}")
-    print(f"Gols contra: {total['gc']}")
+    print(f"Gols pró: {total['gp']} | Gols contra: {total['gc']}")
     print(f"Saldo: {total['gp']-total['gc']}")
 
-    print("\nCASA")
-    print(casa)
+    print("\n🏠 DESEMPENHO EM CASA")
+    print(f"Vitórias: {casa['V']} | Empates: {casa['E']} | Derrotas: {casa['D']}")
 
-    print("\nFORA")
-    print(fora)
+    print("\n✈️ DESEMPENHO FORA")
+    print(f"Vitórias: {fora['V']} | Empates: {fora['E']} | Derrotas: {fora['D']}")
 
-    print(f"\nAproveitamento: {aproveitamento:.1f}%")
+    print(f"\n⭐ Aproveitamento: {aproveitamento:.1f}%")
 
     pausar()
 
